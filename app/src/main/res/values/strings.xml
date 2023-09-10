@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Website Tracker</string>
+    <string name="website_tracker">Website Tracker</string>
+    <string name="alerts">Alerts</string>
+    <string name="icon">Icon</string>
+    <string name="words_to_blur">Words to blur</string>
+    <string name="word">Word</string>
+    <string name="enter_word">Enter word</string>
+    <string name="delete">Delete</string>
+</resources>
