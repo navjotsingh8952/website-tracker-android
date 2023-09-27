@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1068419449414",
+    "project_id": "website-tracker-9db76",
+    "storage_bucket": "website-tracker-9db76.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1068419449414:android:a20afe501baff481584047",
+        "android_client_info": {
+          "package_name": "com.student.websitetracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRF1zrA-9pbCWnmj-x2WONQyEwrbQLLJM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

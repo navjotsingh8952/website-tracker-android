@@ -3,11 +3,14 @@
   <component name="DesignSurface">
     <option name="filePathToZoomLevelMap">
       <map>
+        <entry key="..\:/Android Project/WebsiteTracker/app/src/main/res/layout/activity_alert.xml" value="0.25" />
         <entry key="..\:/Android Project/WebsiteTracker/app/src/main/res/layout/activity_main.xml" value="0.264" />
         <entry key="..\:/Android Project/WebsiteTracker/app/src/main/res/layout/activity_website_tracker.xml" value="0.1" />
         <entry key="..\:/Android Project/WebsiteTracker/app/src/main/res/layout/activity_words_to_blur.xml" value="0.2" />
+        <entry key="..\:/Android Project/WebsiteTracker/app/src/main/res/layout/adapter_alert_item.xml" value="0.4" />
         <entry key="..\:/Android Project/WebsiteTracker/app/src/main/res/layout/adapter_website_tracker_item.xml" value="0.24895833333333334" />
         <entry key="..\:/Android Project/WebsiteTracker/app/src/main/res/layout/adapter_words_to_blur.xml" value="0.4" />
+        <entry key="..\:/Android Project/WebsiteTracker/app/src/main/res/layout/adapteralert_item.xml" value="0.25" />
       </map>
     </option>
   </component>

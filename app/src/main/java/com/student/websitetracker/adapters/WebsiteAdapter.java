@@ -9,13 +9,10 @@ import android.widget.TextView;
 
 import com.squareup.picasso.Picasso;
 import com.student.websitetracker.R;
+import com.student.websitetracker.Utilities;
 import com.student.websitetracker.models.WebsiteTrackerModel;
 
-import java.text.ParseException;
-import java.text.SimpleDateFormat;
-import java.util.Date;
 import java.util.List;
-import java.util.TimeZone;
 
 public class WebsiteAdapter extends BaseAdapter {
     List<WebsiteTrackerModel> websiteTrackerModels;
@@ -55,25 +52,8 @@ public class WebsiteAdapter extends BaseAdapter {
                 .load(websiteTrackerModel.getIconUrl())
 
                 .into(ivIcon);
-        tvDate.setText(convertToTimezone(websiteTrackerModel.getTimestamp(), "ACST"));
+        tvDate.setText(Utilities.convertToTimezone(websiteTrackerModel.getTimestamp()));
         return view;
     }
 
-    public static String convertToTimezone(String isoDate, String timeZone) {
-        SimpleDateFormat isoDateFormat = new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss.SSS'Z'");
-        isoDateFormat.setTimeZone(TimeZone.getTimeZone("UTC"));
-
-        Date date;
-        try {
-            date = isoDateFormat.parse(isoDate);
-        } catch (ParseException e) {
-            e.printStackTrace();
-            return "Invalid ISO date";
-        }
-
-        SimpleDateFormat asiaKolkataDateFormat = new SimpleDateFormat("yyyy-MM-dd HH:mm:ss");
-        asiaKolkataDateFormat.setTimeZone(TimeZone.getDefault());
-
-        return asiaKolkataDateFormat.format(date);
-    }
 }

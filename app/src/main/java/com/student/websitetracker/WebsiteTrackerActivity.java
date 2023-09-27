@@ -24,16 +24,11 @@ public class WebsiteTrackerActivity extends AppCompatActivity {
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_website_tracker);
-        find_ID();
-        listeners();
+        findID();
         getWebsitesData();
     }
 
-    private void listeners() {
-
-    }
-
-    private void find_ID() {
+    private void findID() {
         listViewWebsites = findViewById(R.id.list_view_websites);
     }
 
